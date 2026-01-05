@@ -1,0 +1,21 @@
+.book-img {
+    height: 270px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.book-card {
+    width: 18rem;
+    height: 520px;   /* samakan semua card */
+}
+
+.book-detail-img {
+    width: 140px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.book-detail-img {
+    border: 5px solid red;
+}
